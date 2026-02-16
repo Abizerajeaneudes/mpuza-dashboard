@@ -123,7 +123,7 @@ You can easily customize:
 
 ## Output Screenshot
 
-![Output](screen.png)
+![Output](Capture.PNG)
 
 ## Author
 
